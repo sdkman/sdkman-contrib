@@ -1,0 +1,5 @@
+candidate: jarcart
+register:
+  name: Jar-Cart
+  description: Jar-Cart is a fast, cross-platform CLI tool written in Go to fetch, cache, and execute Java artifacts using a content-addressable cache, hard-linking, isolated JDK runtimes, and multi-module workspace support.
+  website: https://github.com/Sudhanshu-Ambastha/jar-cart
