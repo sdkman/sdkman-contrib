@@ -1,0 +1,21 @@
+applied_at: 2026-12-12T14:22:44Z
+commit: f3aab3b
+run: https://github.com/sdkman/sdkman-contrib/actions/runs/48984973279
+rows:
+- version: 0.6.1
+  platform: LINUX_ARM64
+  sha256: 9bb492cfe377b9598033b569c548c701913e1947aff0b927f2f052ce815df87d
+- version: 0.6.1
+  platform: LINUX_X64
+  sha256: 133cc14be012e4d28ff93bf4bcb726d5c78ea566f75eb6e43f0f5a69f0354b6c
+- version: 0.6.1
+  platform: MAC_ARM64
+  sha256: dc31ca2aa5b3bae88a1363396d1bb5529f99205e3765b7dbcc40de3431435704
+- version: 0.6.1
+  platform: MAC_X64
+  sha256: 468f4e6f6559c8454f7fe4028551091634a92d70ff41e6010ff65369509342da
+- version: 0.6.1
+  platform: WINDOWS_X64
+  sha256: 77910e13ee52ae6b7e3061f6eb85e649782bcf5eaea598c6bfac224761380faf
+tag:
+  stable: 0.6.1
