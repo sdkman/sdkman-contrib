@@ -1,0 +1,51 @@
+applied_at: 2026-12-13T15:22:14Z
+commit: 55c0afa
+run: https://github.com/sdkman/sdkman-contrib/actions/runs/49127154418
+rows:
+- version: 0.6.1
+  platform: LINUX_ARM64
+  sha256: 3f3f5efacfe058584b19f654b6d6a8bad56e2b0f1d3e276031fc2f0f15f68403
+- version: 0.6.1
+  platform: LINUX_X64
+  sha256: 054e56ae3ce2a822a60ff43d86f0864b135e70ac49491a137e4a3aa2402bfd79
+- version: 0.6.1
+  platform: MAC_ARM64
+  sha256: 24afb87628d3618bef4baf6de472bdf5c2ffbb2c7d77f7977cb42c34a6ef2b27
+- version: 0.6.1
+  platform: MAC_X64
+  sha256: de2f994c4f585a3933c3ccdfdefd8e4161156b13799bf21e5ad3dbcf25f18d61
+- version: 0.6.1
+  platform: WINDOWS_X64
+  sha256: 77910e13ee52ae6b7e3061f6eb85e649782bcf5eaea598c6bfac224761380faf
+- version: 0.6.2
+  platform: LINUX_ARM64
+  sha256: 2547eb26e8c9bcc96473ca02b3734d351d9e97a5106d2185f63e44e8506aae0a
+- version: 0.6.2
+  platform: LINUX_X64
+  sha256: 48c468d14ada83f974425a6bda601dc27ea4a5f09afdb74646e79f00a433db35
+- version: 0.6.2
+  platform: MAC_ARM64
+  sha256: 54078aeb2ad31dc79f6a818f3570ad8066f659c7515d1ea12314b17d26edd71e
+- version: 0.6.2
+  platform: MAC_X64
+  sha256: 2ba815b2d9d7e6300db9120ee1d4da2b2528e491c772d3477469f9a700ce187a
+- version: 0.6.2
+  platform: WINDOWS_X64
+  sha256: f01a112a37e140f60b808540a73eb5dfab0102039fc65e7f4fa1897cc2fd340e
+- version: 0.6.3
+  platform: LINUX_ARM64
+  sha256: bbc5987609c3d7bdf66ee9bd4ee863cd03507155eeb8bd011525ab2acdf56d8b
+- version: 0.6.3
+  platform: LINUX_X64
+  sha256: ddccba822587f6a8e33d4120aaf2740560ddae9673cccdb55143fcc6c851539e
+- version: 0.6.3
+  platform: MAC_ARM64
+  sha256: 31068681c2c29d571d26e082c79a68e691db57cafe30d2b1157a191899ba6180
+- version: 0.6.3
+  platform: MAC_X64
+  sha256: 7193701c16eadfef0cb1340cd64929cf2857d739c226875fbcd379ac25696a6c
+- version: 0.6.3
+  platform: WINDOWS_X64
+  sha256: ebb5fe5c6cf5c9d75e21625d7f8e16aa6158eab5fa440a0572c18b66fbbc4e38
+tag:
+  stable: 0.6.3
